@@ -1,160 +1,44 @@
-# William Rouviere
+# William Rouvière
 
-**Software Engineering Student — Epitech Montpellier**
-📍 Montpellier, France
-🔎 Seeking a **6-month Software Development Internship (July → December 2026)**
+**Développeur freelance — j'intègre l'IA dans les outils et les process des startups et des PME.**
 
-I focus on **low-level programming, Unix systems, and software internals** through intensive C projects and system-oriented development.
+Automatisations, outils internes, connecteurs entre vos logiciels et les modèles de langage (Claude, GPT, modèles locaux). Je livre du code propre, testé et documenté, que votre équipe peut reprendre.
 
----
-
-## About Me
-
-* 🎓 First-year student at **Epitech Montpellier**
-* 💻 Strong interest in systems programming & backend engineering
-* 🐧 Daily Linux user (Arch)
-* ⚙️ Comfortable working close to the OS (processes, memory, parsing)
-* 🚀 Learning by building complex projects from scratch
-
-I aim to understand **how software actually works**, from parsing input to binary execution.
+📍 Montpellier · à distance · étudiant en 2e année à Epitech
 
 ---
 
-## Tech Stack
+## Ce que je fais
 
-### Languages
+- **Automatiser un flux de travail** : tri des demandes entrantes, extraction de données dans des documents, relances, rapports.
+- **Construire un outil interne** : tableau de bord, back-office, petite application web branchée sur vos données.
+- **Connecter l'IA à vos outils** : serveurs MCP, API de modèles de langage, agents avec garde-fous.
 
-* C
-* Python
-* Bash
+Offre de départ : **un flux de travail automatisé, livré en 5 jours ouvrés.**
 
-### Environment & Tools
+## Expérience
 
-* Linux / Unix systems
-* Git & GitHub workflows
-* Makefile
-* gdb / valgrind
-* Vim / VS Code
+**Stage de développeur, startup SaaS (juil. → déc. 2026)**
+Fonctionnalités livrées en production sur une application utilisée chaque jour : tableau de bord interne, espace communauté, emails conformes au RGPD, parrainage. Prototypes IA (analyse de documents, extension navigateur, connecteur MCP) et audit de sécurité.
+*TypeScript · Next.js · Node · PostgreSQL · API de modèles de langage*
 
-### Core Concepts
+## Projets à voir
 
-* Process management & execution
-* File descriptors & I/O
-* Parsing & interpreters
-* Memory management
-* CLI tools design
-* Compilation pipeline basics
+| Projet | En bref | Stack |
+|---|---|---|
+| [Bot-crypto](https://github.com/Willi363363/Bot-crypto) | Bot de signaux de trading : indicateurs, backtest avec frais, optimisation des paramètres, alertes Discord, exécution planifiée | Python · CCXT · Optuna · GitHub Actions |
+| [spotify_dj_mixer](https://github.com/Willi363363/spotify_dj_mixer) | Mode DJ pour Spotify sur Linux : transitions calées sur le rythme, filtres, boucles | Python · Spicetify · PipeWire |
+| [cicada-lp2-sweeps](https://github.com/Willi363363/cicada-lp2-sweeps) | Cryptanalyse reproductible : ~391 M d'alignements testés, protocole déclaré à l'avance, corrections publiques | Python · pytest |
+| [mncc](https://github.com/Willi363363/mncc) | Compilateur d'un sous-ensemble du C vers l'assembleur | C |
+| [my-42sh-mirror](https://github.com/Willi363363/my-42sh-mirror) | Shell Unix réécrit de zéro : pipes, redirections, processus | C |
 
----
+## Stack
 
-## Featured Projects
+**Au quotidien** : TypeScript, Next.js, Node, Python, PostgreSQL, API Claude et OpenAI, MCP
+**Aussi** : Rust, C, Linux (Arch), Docker, GitHub Actions
 
-### 🐚 Minishell
+## Me contacter
 
-Unix shell reimplementation written in C.
+Un process qui vous prend du temps chaque semaine ? Écrivez-moi, je vous dis en 30 minutes ce qui peut être automatisé.
 
-**Highlights**
-
-* command parsing (AST-like logic)
-* pipes & redirections
-* fork / exec process handling
-* environment variable management
-
-➡️ https://github.com/Willi363363/my-42sh-mirror
-
----
-
-### ⛏️ Minecraft Clone (CSFML)
-
-3D-style sandbox project using **CSFML**.
-
-**What it demonstrates**
-
-* graphics programming in C
-* event handling & rendering loop
-* game architecture fundamentals
-* performance constraints handling
-
-➡️ https://github.com/Willi363363/myworld
-
----
-
-### ⚙️ C → ASM Transpiler
-
-Compiler-style project translating C-like input into Assembly and producing a binary.
-
-**Concepts explored**
-
-* lexical analysis
-* parsing
-* code generation
-* compilation pipeline understanding
-
-➡️ https://github.com/Willi363363/mncc
-
----
-
-### 🧭 Amazed — Path Handling Algorithm
-
-Graph/path resolution project focused on algorithmic optimization.
-
-**Key ideas**
-
-* graph traversal
-* pathfinding strategies
-* performance reasoning
-* data structure design
-
-➡️ https://github.com/Willi363363/amazed
-
----
-
-### 🐼 Panda Recreation in C
-
-Low-level reimplementation project exploring architecture and structured program design.
-
-➡️ https://github.com/Willi363363/cuddle
-
----
-
-## Currently Learning
-
-* Advanced C programming patterns
-* Shell & OS internals
-* Compiler fundamentals
-* Software architecture
-* Debugging complex systems
-
----
-
-## What I'm Looking For
-
-A development internship where I can:
-
-* contribute to real production code
-* learn professional engineering workflows
-* improve code quality & debugging skills
-* collaborate within a development team
-
-Open to:
-
-* Backend development
-* Systems programming
-* Software engineering
-* Cybersecurity environments
-
-Any company that can provide me with professional experience, insight into the corporate world, and technical or soft skills.
-
----
-
-## Contact
-
-* LinkedIn: https://www.linkedin.com/in/william-rouviere-a918922b9
-* Email: [william-byron.rouviere@epitech.eu](mailto:william-byron.rouviere@epitech.eu)
-* Location: Montpellier, France
-
----
-
-## Notes
-
-Most repositories are academic or experimental projects focused on **deep technical understanding** rather than polished products.
+[LinkedIn](https://www.linkedin.com/in/william-rouviere-a918922b9) · ✉️ [williamrouviere@outlook.fr](mailto:williamrouviere@outlook.fr)
