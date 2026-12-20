@@ -26,11 +26,11 @@ Fonctionnalités livrées en production sur une application utilisée chaque jou
 
 | Projet | En bref | Stack |
 |---|---|---|
-| [Bot-crypto](https://github.com/Willi363363/Bot-crypto) | Bot de signaux de trading : indicateurs, backtest avec frais, optimisation des paramètres, alertes Discord, exécution planifiée | Python · CCXT · Optuna · GitHub Actions |
-| [spotify_dj_mixer](https://github.com/Willi363363/spotify_dj_mixer) | Mode DJ pour Spotify sur Linux : transitions calées sur le rythme, filtres, boucles | Python · Spicetify · PipeWire |
+| [Wikifake](https://github.com/Willi363363/Wikifake) | Jeu en équipe : un modèle de langage glisse des erreurs dans un article Wikipédia, les joueurs doivent les trouver | TypeScript · API de modèles de langage |
 | [cicada-lp2-sweeps](https://github.com/Willi363363/cicada-lp2-sweeps) | Cryptanalyse reproductible : ~391 M d'alignements testés, protocole déclaré à l'avance, corrections publiques | Python · pytest |
-| [mncc](https://github.com/Willi363363/mncc) | Compilateur d'un sous-ensemble du C vers l'assembleur | C |
-| [my-42sh-mirror](https://github.com/Willi363363/my-42sh-mirror) | Shell Unix réécrit de zéro : pipes, redirections, processus | C |
+| Assistant IA personnel *(privé)* | Serveurs MCP qui branchent Claude et une IA locale sur mes mails, agendas et notes, avec une règle stricte : rien n'est envoyé sans mon accord | Python · MCP · Ollama |
+
+Démos clients en cours : tri IA des demandes entrantes, connecteur MCP, tableau de bord Stripe et PostgreSQL.
 
 ## Stack
 
