@@ -26,6 +26,7 @@ Fonctionnalités livrées en production sur une application utilisée chaque jou
 
 | Projet | En bref | Stack |
 |---|---|---|
+| [soos](https://github.com/soos-security/soos) | Déverrouillage par reconnaissance faciale pour Linux, 100 % local : module PAM, démon isolé, appli de bureau, compagnon mobile. Contributeur principal (plus de la moitié des commits) | Rust · ONNX Runtime · PAM · systemd |
 | [Wikifake](https://github.com/Willi363363/Wikifake) | Jeu en équipe : un modèle de langage glisse des erreurs dans un article Wikipédia, les joueurs doivent les trouver | TypeScript · API de modèles de langage |
 | [cicada-lp2-sweeps](https://github.com/Willi363363/cicada-lp2-sweeps) | Cryptanalyse reproductible : ~391 M d'alignements testés, protocole déclaré à l'avance, corrections publiques | Python · pytest |
 | Assistant IA personnel *(privé)* | Serveurs MCP qui branchent Claude et une IA locale sur mes mails, agendas et notes, avec une règle stricte : rien n'est envoyé sans mon accord | Python · MCP · Ollama |
