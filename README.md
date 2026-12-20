@@ -30,7 +30,7 @@ Fonctionnalités livrées en production sur une application utilisée chaque jou
 | [veille-ia](https://github.com/Willi363363/veille-ia) | Veille automatique : flux RSS filtrés, digest rédigé par un modèle de langage, envoi sur Discord, planifié sans serveur | Python · API compatible OpenAI · GitHub Actions |
 | [Wikifake](https://github.com/Willi363363/Wikifake) | Jeu en équipe : un modèle de langage glisse des erreurs dans un article Wikipédia, les joueurs doivent les trouver | TypeScript · API de modèles de langage |
 | [cicada-lp2-sweeps](https://github.com/Willi363363/cicada-lp2-sweeps) | Cryptanalyse reproductible : ~391 M d'alignements testés, protocole déclaré à l'avance, corrections publiques | Python · pytest |
-| Assistant IA personnel *(privé)* | Serveurs MCP qui branchent Claude et une IA locale sur mes mails, agendas et notes, avec une règle stricte : rien n'est envoyé sans mon accord | Python · MCP · Ollama |
+| [assistant-mcp](https://github.com/Willi363363/assistant-mcp) | Serveur MCP d'assistant de bureau : lecture seule, brouillons validés par un humain, garde-fous contre l'injection d'instructions. Version publique de l'assistant que j'utilise au quotidien | Python · MCP · pytest |
 
 Démos clients en cours : tri IA des demandes entrantes, connecteur MCP, tableau de bord Stripe et PostgreSQL.
 
