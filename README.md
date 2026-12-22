@@ -29,7 +29,7 @@ Fonctionnalités livrées en production sur une application utilisée chaque jou
 | [soos](https://github.com/soos-security/soos) | Déverrouillage par reconnaissance faciale pour Linux, 100 % local : module PAM, démon isolé, appli de bureau, compagnon mobile. Contributeur principal (plus de la moitié des commits) | Rust · ONNX Runtime · PAM · systemd |
 | [veille-ia](https://github.com/Willi363363/veille-ia) | Veille automatique : flux RSS filtrés, digest rédigé par un modèle de langage, envoi sur Discord, planifié sans serveur | Python · API compatible OpenAI · GitHub Actions |
 | [Wikifake](https://github.com/Willi363363/Wikifake) | Jeu en équipe : un modèle de langage glisse des erreurs dans un article Wikipédia, les joueurs doivent les trouver | TypeScript · API de modèles de langage |
-| [cicada-lp2-sweeps](https://github.com/Willi363363/cicada-lp2-sweeps) | Cryptanalyse reproductible : ~391 M d'alignements testés, protocole déclaré à l'avance, corrections publiques | Python · pytest |
+| [Cicada 3301](https://github.com/njloof/cicada-lp2-sweeps/pull/1) | Banc d'essai sur une énigme jamais résolue : environ 78 000 livres testés comme clés, 190 h de calcul sur carte graphique, aucun déchiffrement. Résultats proposés en relecture au projet de njloof | Python · GPU |
 | [assistant-mcp](https://github.com/Willi363363/assistant-mcp) | Serveur MCP d'assistant de bureau : lecture seule, brouillons validés par un humain, garde-fous contre l'injection d'instructions. Version publique de l'assistant que j'utilise au quotidien | Python · MCP · pytest |
 
 Démos clients en cours : tri IA des demandes entrantes, connecteur MCP, tableau de bord Stripe et PostgreSQL.
