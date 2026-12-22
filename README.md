@@ -1,4 +1,4 @@
-# William Rouvière
+# William Rouviere
 
 **Développeur freelance — j'intègre l'IA dans les outils et les process des startups et des PME.**
 
