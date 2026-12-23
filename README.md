@@ -24,7 +24,7 @@ Offre de départ : **un flux de travail automatisé, livré en 5 jours ouvrés.*
 
 ## Expérience
 
-**Stage de développeur, startup SaaS (juil. → déc. 2026)**
+**Stage de développeur, startup SaaS (4 mois, du 27 juillet au 2 décembre 2026)**
 Fonctionnalités livrées en production sur une application utilisée chaque jour : tableau de bord interne, espace communauté, emails conformes au RGPD, parrainage. Prototypes IA (analyse de documents, extension navigateur, connecteur MCP) et audit de sécurité.
 *TypeScript · Next.js · Node · PostgreSQL · API de modèles de langage*
 
