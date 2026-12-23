@@ -13,6 +13,10 @@ Automatisations, outils internes, connecteurs entre vos logiciels et les modèle
 - **Automatiser un flux de travail** : tri des demandes entrantes, extraction de données dans des documents, relances, rapports.
 - **Construire un outil interne** : tableau de bord, back-office, petite application web branchée sur vos données.
 - **Connecter l'IA à vos outils** : serveurs MCP, API de modèles de langage, agents avec garde-fous.
+- **Créer un site ou une page de vente** : site vitrine, prise de rendez-vous, formulaire, paiement en ligne.
+- **Répondre aux questions de vos clients** : assistant sur votre site, basé sur vos propres documents, qui passe la main à un humain si besoin.
+- **Remettre de l'ordre dans vos fichiers Excel et Google Sheets** : nettoyage, calculs automatiques, rapports générés tout seuls.
+- **Réparer ou terminer une application existante** : correction de bugs, nouvelles fonctions, projets commencés avec une IA et restés bloqués.
 
 Offre de départ : **un flux de travail automatisé, livré en 5 jours ouvrés.**
 
