@@ -50,4 +50,4 @@ Démos clients en cours : tri IA des demandes entrantes, connecteur MCP, tableau
 
 Un process qui vous prend du temps chaque semaine ? Écrivez-moi, je vous dis en 30 minutes ce qui peut être automatisé.
 
-[LinkedIn](https://www.linkedin.com/in/william-rouviere-a918922b9) · ✉️ [williamrouviere@outlook.fr](mailto:williamrouviere@outlook.fr)
+[LinkedIn](https://www.linkedin.com/in/william-rouviere) · ✉️ [williamrouviere@outlook.fr](mailto:williamrouviere@outlook.fr)
