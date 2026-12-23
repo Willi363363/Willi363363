@@ -6,6 +6,8 @@ Automatisations, outils internes, connecteurs entre vos logiciels et les modèle
 
 📍 Montpellier · à distance · étudiant en 2e année à Epitech
 
+🇬🇧 *CS student at Epitech and freelance developer: AI integrations, automation and internal tools. Feel free to contact me in English.*
+
 ---
 
 ## Ce que je fais
