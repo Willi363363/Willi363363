@@ -35,7 +35,7 @@ Fonctionnalités livrées en production sur une application utilisée chaque jou
 | [soos](https://github.com/soos-security/soos) | Déverrouillage par reconnaissance faciale pour Linux, 100 % local : module PAM, démon isolé, appli de bureau, compagnon mobile. Contributeur principal (plus de la moitié des commits) | Rust · ONNX Runtime · PAM · systemd |
 | [Wikifake](https://github.com/Willi363363/Wikifake) | Jeu en équipe : un modèle de langage glisse des erreurs dans un article Wikipédia, les joueurs doivent les trouver | TypeScript · API de modèles de langage |
 | [mncc](https://github.com/Willi363363/mncc) | Compilateur C écrit de zéro, en équipe : il lit du code C et produit lui-même le programme final, avec son propre assembleur x86-64 | C |
-| [42sh](https://github.com/rouviere-epitech/42sh) | Shell Unix complet (commandes enchaînées, redirections, alias, historique), développé à quatre pendant la première année à Epitech | C |
+| [Pathé Séances](https://github.com/Willi363363/pathe-seances) | Extension de navigateur qui trouve des places côte à côte au cinéma, sans ouvrir chaque séance : 87 séances vérifiées en 32 secondes. Projet personnel, non affilié à Pathé | TypeScript · Preact · Playwright |
 | [tardis](https://github.com/rouviere-epitech/tardis) | Prédiction des retards de trains SNCF : nettoyage des données, modèle de prédiction et tableau de bord interactif | Python · scikit-learn · Streamlit |
 | [Meeting Companion](https://github.com/Willi363363/meeting-companion) | Assistant de réunion pour Linux : transcription en direct sur la machine, questions à l'IA pendant l'appel, synthèse à la fin. Réalisé avec [Hypotew](https://github.com/Hypotew) | Rust · Tauri · Whisper · API de modèles de langage |
 
