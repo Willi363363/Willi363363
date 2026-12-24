@@ -1,8 +1,8 @@
 # William Rouviere
 
-**Développeur freelance — j'intègre l'IA dans les outils et les process des startups et des PME.**
+**Développeur freelance : je crée des outils et des automatisations pour les petites entreprises.**
 
-Automatisations, outils internes, connecteurs entre vos logiciels et les modèles de langage (Claude, GPT, modèles locaux). Je livre du code propre, testé et documenté, que votre équipe peut reprendre.
+Je m'occupe des tâches qui se répètent, des tableaux en désordre, des petits outils sur mesure et des sites. Avec de l'IA quand elle sert vraiment. Le code est propre, testé et documenté.
 
 🌐 **[williamrouviere.dev](https://williamrouviere.dev)** : mes services avec leurs prix, des démos à essayer et mes projets
 
@@ -12,17 +12,24 @@ Automatisations, outils internes, connecteurs entre vos logiciels et les modèle
 
 ---
 
-## Ce que je fais
+## Mes services
 
-- **Automatiser un flux de travail** : tri des demandes entrantes, extraction de données dans des documents, relances, rapports.
-- **Construire un outil interne** : tableau de bord, back-office, petite application web branchée sur vos données.
-- **Connecter l'IA à vos outils** : serveurs MCP, API de modèles de langage, agents avec garde-fous.
-- **Créer un site ou une page de vente** : site vitrine, prise de rendez-vous, formulaire, paiement en ligne.
-- **Répondre aux questions de vos clients** : assistant sur votre site, basé sur vos propres documents, qui passe la main à un humain si besoin.
-- **Remettre de l'ordre dans vos fichiers Excel et Google Sheets** : nettoyage, calculs automatiques, rapports générés tout seuls.
-- **Réparer ou terminer une application existante** : correction de bugs, nouvelles fonctions, projets commencés avec une IA et restés bloqués.
+| Service | Ce que vous recevez | Prix |
+|---|---|---|
+| [Excel ou Google Sheets](https://williamrouviere.dev/#excel) | Votre fichier nettoyé, avec des totaux qui se calculent tout seuls et la liste de ce qui a été corrigé. | 99 € |
+| [Dépannage d'une application](https://williamrouviere.dev/#depannage) | Un problème précis corrigé, avec une explication claire. | 99 € |
+| [Automatisation](https://williamrouviere.dev/#automatisation) | Une tâche répétitive qui se fait toute seule, et qui attend votre accord. | 199 € |
+| [Assistant pour vos clients](https://williamrouviere.dev/#assistant) | Une bulle de questions sur votre site, basée sur 20 documents au plus. | 199 € |
+| [Page de vente](https://williamrouviere.dev/#page-de-vente) | Une page pour une offre, avec un formulaire de contact. | 249 € |
+| [IA branchée à un logiciel](https://williamrouviere.dev/#ia-logiciel) | Une IA qui répond à partir de vos données, sans pouvoir rien y modifier. | 249 € |
+| [Outil interne](https://williamrouviere.dev/#outil-interne) | Un écran sur mesure : une liste, une recherche et vos chiffres clés. | 349 € |
+| [Site vitrine](https://williamrouviere.dev/#site-vitrine) | Jusqu'à 5 pages, lisibles sur téléphone, avec un formulaire. | 390 € |
 
-Offre de départ : **un flux de travail automatisé, livré en 5 jours ouvrés.**
+Chaque service a [une démo à essayer](https://williamrouviere.dev/#services) sur mon site.
+
+**Vous payez seulement si ça marche.** On vérifie ensemble avant le paiement.
+
+Pour les professionnels : entreprises, commerçants, indépendants. Tarifs de lancement, sans TVA à ajouter. Premières missions dès janvier 2027.
 
 ## Expérience
 
@@ -41,8 +48,6 @@ Fonctionnalités livrées en production sur une application utilisée chaque jou
 | [tardis](https://github.com/rouviere-epitech/tardis) | Prédiction des retards de trains SNCF : nettoyage des données, modèle de prédiction et tableau de bord interactif | Python · scikit-learn · Streamlit |
 | [Meeting Companion](https://github.com/Willi363363/meeting-companion) | Assistant de réunion pour Linux : transcription en direct sur la machine, questions à l'IA pendant l'appel, synthèse à la fin. Réalisé avec [Hypotew](https://github.com/Hypotew) | Rust · Tauri · Whisper · API de modèles de langage |
 
-Démos clients en cours : tri IA des demandes entrantes, connecteur MCP, tableau de bord Stripe et PostgreSQL.
-
 ## Stack
 
 **Au quotidien** : TypeScript, Next.js, Node, Python, PostgreSQL, API Claude et OpenAI, MCP
@@ -50,6 +55,6 @@ Démos clients en cours : tri IA des demandes entrantes, connecteur MCP, tableau
 
 ## Me contacter
 
-Un process qui vous prend du temps chaque semaine ? Écrivez-moi, je vous dis en 30 minutes ce qui peut être automatisé.
+Une tâche vous prend du temps chaque semaine ? Écrivez-moi. On en parle 30 minutes, gratuitement, puis vous recevez un devis écrit.
 
 [Portfolio](https://williamrouviere.dev) · [LinkedIn](https://www.linkedin.com/in/william-rouviere) · ✉️ [contact@williamrouviere.dev](mailto:contact@williamrouviere.dev)
