@@ -4,6 +4,8 @@
 
 Automatisations, outils internes, connecteurs entre vos logiciels et les modèles de langage (Claude, GPT, modèles locaux). Je livre du code propre, testé et documenté, que votre équipe peut reprendre.
 
+🌐 **[williamrouviere.dev](https://williamrouviere.dev)** : mes services avec leurs prix, des démos à essayer et mes projets
+
 📍 Montpellier · à distance · étudiant en 2e année à Epitech
 
 🇬🇧 *CS student at Epitech and freelance developer: AI integrations, automation and internal tools. Feel free to contact me in English.*
@@ -50,4 +52,4 @@ Démos clients en cours : tri IA des demandes entrantes, connecteur MCP, tableau
 
 Un process qui vous prend du temps chaque semaine ? Écrivez-moi, je vous dis en 30 minutes ce qui peut être automatisé.
 
-[LinkedIn](https://www.linkedin.com/in/william-rouviere) · ✉️ [contact@williamrouviere.dev](mailto:contact@williamrouviere.dev)
+[Portfolio](https://williamrouviere.dev) · [LinkedIn](https://www.linkedin.com/in/william-rouviere) · ✉️ [contact@williamrouviere.dev](mailto:contact@williamrouviere.dev)
