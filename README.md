@@ -16,20 +16,20 @@ Je m'occupe des tâches qui se répètent, des tableaux en désordre, des petits
 
 | Service | Ce que vous recevez | Prix |
 |---|---|---|
-| [Excel ou Google Sheets](https://williamrouviere.dev/#excel) | Votre fichier nettoyé, avec des totaux qui se calculent tout seuls et la liste de ce qui a été corrigé. | 99 € |
-| [Dépannage d'une application](https://williamrouviere.dev/#depannage) | Un problème précis corrigé, avec une explication claire. | 99 € |
-| [Automatisation](https://williamrouviere.dev/#automatisation) | Une tâche répétitive qui se fait toute seule, et qui attend votre accord. | 199 € |
-| [Assistant pour vos clients](https://williamrouviere.dev/#assistant) | Une bulle de questions sur votre site, basée sur 20 documents au plus. | 199 € |
-| [Page de vente](https://williamrouviere.dev/#page-de-vente) | Une page pour une offre, avec un formulaire de contact. | 249 € |
-| [IA branchée à un logiciel](https://williamrouviere.dev/#ia-logiciel) | Une IA qui répond à partir de vos données, sans pouvoir rien y modifier. | 249 € |
-| [Outil interne](https://williamrouviere.dev/#outil-interne) | Un écran sur mesure : une liste, une recherche et vos chiffres clés. | 349 € |
-| [Site vitrine](https://williamrouviere.dev/#site-vitrine) | Jusqu'à 5 pages, lisibles sur téléphone, avec un formulaire. | 390 € |
+| [Excel ou Google Sheets](https://williamrouviere.dev/#excel) | Votre fichier nettoyé, avec des totaux qui se calculent tout seuls et la liste de ce qui a été corrigé. | à partir de 99 € |
+| [Dépannage d'une application](https://williamrouviere.dev/#depannage) | Un problème précis corrigé, avec une explication claire. | à partir de 99 € |
+| [Automatisation](https://williamrouviere.dev/#automatisation) | Une tâche répétitive qui se fait toute seule, et qui attend votre accord. | à partir de 199 € |
+| [Assistant pour vos clients](https://williamrouviere.dev/#assistant) | Une bulle de questions sur votre site, basée sur 20 documents au plus. | à partir de 199 € |
+| [Page de vente](https://williamrouviere.dev/#page-de-vente) | Une page pour une offre, avec un formulaire de contact. | à partir de 249 € |
+| [IA branchée à un logiciel](https://williamrouviere.dev/#ia-logiciel) | Une IA qui répond à partir de vos données, sans pouvoir rien y modifier. | à partir de 249 € |
+| [Outil interne](https://williamrouviere.dev/#outil-interne) | Un écran sur mesure : une liste, une recherche et vos chiffres clés. | à partir de 349 € |
+| [Site vitrine](https://williamrouviere.dev/#site-vitrine) | Jusqu'à 5 pages, lisibles sur téléphone, avec un formulaire. | à partir de 390 € |
 
 Chaque service a [une démo à essayer](https://williamrouviere.dev/#services) sur mon site.
 
 **Vous payez seulement si ça marche.** On vérifie ensemble avant le paiement.
 
-Pour les professionnels : entreprises, commerçants, indépendants. Tarifs de lancement, sans TVA à ajouter. Premières missions dès janvier 2027.
+Pour les professionnels : entreprises, commerçants, indépendants. Le prix exact est fixé dans le devis, avant de commencer. Tarifs de lancement, sans TVA à ajouter. Premières missions dès janvier 2027.
 
 ## Expérience
 
